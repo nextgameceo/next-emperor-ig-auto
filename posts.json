@@ -2537,6 +2537,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "昼職1年目の戸惑い3つの乗り越え方 戸惑うのはふつうのこと ルールの違いに戸惑う 言葉づかいは型で覚える 評価の見え方が変わる まず今週できる3つ",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9064b19b5d1bb23c9886785f8537e45bba8d9a3b/images/2026-11-29/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9064b19b5d1bb23c9886785f8537e45bba8d9a3b/images/2026-11-29/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9064b19b5d1bb23c9886785f8537e45bba8d9a3b/images/2026-11-29/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9064b19b5d1bb23c9886785f8537e45bba8d9a3b/images/2026-11-29/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9064b19b5d1bb23c9886785f8537e45bba8d9a3b/images/2026-11-29/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9064b19b5d1bb23c9886785f8537e45bba8d9a3b/images/2026-11-29/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9064b19b5d1bb23c9886785f8537e45bba8d9a3b/images/2026-11-29/slide07.jpg"
+      ],
       "images": [
         "images/2026-11-29/slide01.jpg",
         "images/2026-11-29/slide02.jpg",
@@ -2546,6 +2555,9 @@
         "images/2026-11-29/slide06.jpg",
         "images/2026-11-29/slide07.jpg"
       ],
+      "media_id": "17908854114351419",
+      "permalink": "https://www.instagram.com/p/DgUxFPupSdO/",
+      "published_at": "2026-11-29T11:53:05+0000",
       "slides": [
         {
           "body": "新しい環境では、慣れないことが続いて当たり前です。戸惑いは力不足ではなく、変化の途中にいる印があります。まず気持ちを軽くしてから読み進めてください。",
@@ -2568,7 +2580,7 @@
           "heading": "まず今週できる3つ"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "つまずきやすい場面と持ち帰れる行動",
       "theme": "mindset",
       "title": "昼職1年目の戸惑い\n3つの乗り越え方"
