@@ -2635,6 +2635,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "異業種の新人が3か月で迷わない手順 最初の1週間を決める 社内の言葉を一覧にする 経験を仕事に結びつける 小さな振り返りを続ける まず1つだけ試してみる",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/4ccb06254d669da58b32c8ae09e7abb16c897706/images/2026-11-30/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/4ccb06254d669da58b32c8ae09e7abb16c897706/images/2026-11-30/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/4ccb06254d669da58b32c8ae09e7abb16c897706/images/2026-11-30/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/4ccb06254d669da58b32c8ae09e7abb16c897706/images/2026-11-30/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/4ccb06254d669da58b32c8ae09e7abb16c897706/images/2026-11-30/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/4ccb06254d669da58b32c8ae09e7abb16c897706/images/2026-11-30/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/4ccb06254d669da58b32c8ae09e7abb16c897706/images/2026-11-30/slide07.jpg"
+      ],
       "images": [
         "images/2026-11-30/slide01.jpg",
         "images/2026-11-30/slide02.jpg",
@@ -2644,6 +2653,9 @@
         "images/2026-11-30/slide06.jpg",
         "images/2026-11-30/slide07.jpg"
       ],
+      "media_id": "17960160774276455",
+      "permalink": "https://www.instagram.com/p/DgXV7WkDOoJ/",
+      "published_at": "2026-11-30T11:53:30+0000",
       "slides": [
         {
           "body": "初日から数日分の流れを、1枚の紙にまとめて渡します。誰に何を聞けばよいか、どこまで任せるかも書いておくと、新人は動き方を想像しやすくなります。",
@@ -2666,7 +2678,7 @@
           "heading": "まず1つだけ試してみる"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "受け入れ側が整える4つの工夫",
       "theme": "onboarding",
       "title": "異業種の新人が\n3か月で迷わない手順"
