@@ -2715,6 +2715,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "公式サイトで求人を探す応募までの4ステップ まず求人一覧を眺める 詳細ページを開く メモで比べてみる 応募は本人が直接 面接や採用は企業が",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/3e79cef7e2b4f40f24a88c4b54600c3e74ee307a/images/2026-12-01/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/3e79cef7e2b4f40f24a88c4b54600c3e74ee307a/images/2026-12-01/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/3e79cef7e2b4f40f24a88c4b54600c3e74ee307a/images/2026-12-01/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/3e79cef7e2b4f40f24a88c4b54600c3e74ee307a/images/2026-12-01/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/3e79cef7e2b4f40f24a88c4b54600c3e74ee307a/images/2026-12-01/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/3e79cef7e2b4f40f24a88c4b54600c3e74ee307a/images/2026-12-01/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/3e79cef7e2b4f40f24a88c4b54600c3e74ee307a/images/2026-12-01/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-01/slide01.jpg",
         "images/2026-12-01/slide02.jpg",
@@ -2724,6 +2733,9 @@
         "images/2026-12-01/slide06.jpg",
         "images/2026-12-01/slide07.jpg"
       ],
+      "media_id": "18032926268858594",
+      "permalink": "https://www.instagram.com/p/DgZ6lgTEis-/",
+      "published_at": "2026-12-01T11:52:18+0000",
       "slides": [
         {
           "body": "公式サイトには、提携企業の求人が掲載されています。最初から決めなくて大丈夫。気になる仕事名や職種を、ゆっくり見てみましょう。",
@@ -2746,7 +2758,7 @@
           "heading": "面接や採用は企業が"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "求人の見方と応募方法を順番に紹介",
       "theme": "how_to_apply",
       "title": "公式サイトで求人を探す\n応募までの4ステップ"
