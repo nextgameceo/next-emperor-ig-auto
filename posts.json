@@ -2787,6 +2787,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "接客の経験が活きる仕事の見方 職種名より中身を見る 経験を3つに分けてみる 近い場面を探してみる 気になる点はメモに残す まず1つ詳細ページを開く",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/da181ffe329cbd1cce275571d6212deaa7a5f619/images/2026-12-02/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/da181ffe329cbd1cce275571d6212deaa7a5f619/images/2026-12-02/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/da181ffe329cbd1cce275571d6212deaa7a5f619/images/2026-12-02/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/da181ffe329cbd1cce275571d6212deaa7a5f619/images/2026-12-02/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/da181ffe329cbd1cce275571d6212deaa7a5f619/images/2026-12-02/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/da181ffe329cbd1cce275571d6212deaa7a5f619/images/2026-12-02/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/da181ffe329cbd1cce275571d6212deaa7a5f619/images/2026-12-02/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-02/slide01.jpg",
         "images/2026-12-02/slide02.jpg",
@@ -2796,6 +2805,9 @@
         "images/2026-12-02/slide06.jpg",
         "images/2026-12-02/slide07.jpg"
       ],
+      "media_id": "17970724728211196",
+      "permalink": "https://www.instagram.com/p/Dgcgc81khJt/",
+      "published_at": "2026-12-02T12:01:41+0000",
       "slides": [
         {
           "body": "職種名だけで選ぶと、自分に合う仕事を見逃すことがあります。詳細ページの仕事内容を読み、どんな場面で人と関わるのかを確かめてみましょう。",
@@ -2818,7 +2830,7 @@
           "heading": "まず1つ詳細ページを開く"
         }
       ],
-      "status": "publishing",
+      "status": "published",
       "subtitle": "職種を見る4つの視点とメモのコツ",
       "theme": "job_types",
       "title": "接客の経験が\n活きる仕事の見方"
