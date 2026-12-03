@@ -2876,6 +2876,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "新しい販路は探し方で変わる まず今の販路を書き出す 広げたい先を1つ決める 社内でやることを分ける 営業代行を使う場面を知る 相談前にメモを1枚つくる",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/60e0757323a5153ee2dc7bf3b13fe50e097b2c38/images/2026-12-03/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/60e0757323a5153ee2dc7bf3b13fe50e097b2c38/images/2026-12-03/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/60e0757323a5153ee2dc7bf3b13fe50e097b2c38/images/2026-12-03/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/60e0757323a5153ee2dc7bf3b13fe50e097b2c38/images/2026-12-03/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/60e0757323a5153ee2dc7bf3b13fe50e097b2c38/images/2026-12-03/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/60e0757323a5153ee2dc7bf3b13fe50e097b2c38/images/2026-12-03/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/60e0757323a5153ee2dc7bf3b13fe50e097b2c38/images/2026-12-03/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-03/slide01.jpg",
         "images/2026-12-03/slide02.jpg",
@@ -2885,6 +2894,9 @@
         "images/2026-12-03/slide06.jpg",
         "images/2026-12-03/slide07.jpg"
       ],
+      "media_id": "18386149729240081",
+      "permalink": "https://www.instagram.com/p/DgfFIQNEQC3/",
+      "published_at": "2026-12-03T12:00:45+0000",
       "slides": [
         {
           "body": "今どこで、誰に、どう売っているかを紙に書き出します。紹介が中心なのか、問い合わせ待ちなのか。現状が見えると、足りない入口が分かってきます。",
@@ -2907,7 +2919,7 @@
           "heading": "相談前にメモを1枚つくる"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "販路開拓を進める4つの見直しポイント",
       "theme": "sales_support",
       "title": "新しい販路は\n探し方で変わる"
