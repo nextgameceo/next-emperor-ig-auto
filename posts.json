@@ -3028,6 +3028,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "面接の経歴の話3つの順で整理 まず経歴を書き出す 仕事の中身を一文にする 場面を1つだけ選ぶ 声に出して確かめる まずは1枚書いてみる",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/91df6fe48b6ff4da130cfb3d3677ddb9247e2d3c/images/2026-12-05/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/91df6fe48b6ff4da130cfb3d3677ddb9247e2d3c/images/2026-12-05/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/91df6fe48b6ff4da130cfb3d3677ddb9247e2d3c/images/2026-12-05/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/91df6fe48b6ff4da130cfb3d3677ddb9247e2d3c/images/2026-12-05/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/91df6fe48b6ff4da130cfb3d3677ddb9247e2d3c/images/2026-12-05/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/91df6fe48b6ff4da130cfb3d3677ddb9247e2d3c/images/2026-12-05/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/91df6fe48b6ff4da130cfb3d3677ddb9247e2d3c/images/2026-12-05/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-05/slide01.jpg",
         "images/2026-12-05/slide02.jpg",
@@ -3037,6 +3046,9 @@
         "images/2026-12-05/slide06.jpg",
         "images/2026-12-05/slide07.jpg"
       ],
+      "media_id": "17904900951610557",
+      "permalink": "https://www.instagram.com/p/DgkN3qsjczo/",
+      "published_at": "2026-12-05T11:53:18+0000",
       "slides": [
         {
           "body": "紙を1枚用意して、これまでの仕事を順に書き出します。期間や肩書より、毎日やっていたことを中心に。思いつくまま、短い言葉で並べるだけで十分です。",
@@ -3059,7 +3071,7 @@
           "heading": "まずは1枚書いてみる"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "メモ1枚で整える4つの手順",
       "theme": "interview_prep",
       "title": "面接の経歴の話\n3つの順で整理"
