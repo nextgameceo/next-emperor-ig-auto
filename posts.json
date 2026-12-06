@@ -3108,6 +3108,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "SNS求人で人が来ない原因は発信の順番 まず投稿より順番 読む人を一人決める 仕事の一日を見せる 広告は入口を整えて 続ける仕組みを作る",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ecb0521e8f496efae6cf2774522e12c38b9d5c06/images/2026-12-06/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ecb0521e8f496efae6cf2774522e12c38b9d5c06/images/2026-12-06/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ecb0521e8f496efae6cf2774522e12c38b9d5c06/images/2026-12-06/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ecb0521e8f496efae6cf2774522e12c38b9d5c06/images/2026-12-06/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ecb0521e8f496efae6cf2774522e12c38b9d5c06/images/2026-12-06/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ecb0521e8f496efae6cf2774522e12c38b9d5c06/images/2026-12-06/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ecb0521e8f496efae6cf2774522e12c38b9d5c06/images/2026-12-06/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-06/slide01.jpg",
         "images/2026-12-06/slide02.jpg",
@@ -3117,6 +3126,9 @@
         "images/2026-12-06/slide06.jpg",
         "images/2026-12-06/slide07.jpg"
       ],
+      "media_id": "17969665446227392",
+      "permalink": "https://www.instagram.com/p/Dgmyo6ImlLO/",
+      "published_at": "2026-12-06T11:53:00+0000",
       "slides": [
         {
           "body": "SNSや広告で求人を出す前に、順番を見直してみましょう。誰に・何を・どこで伝えるかが決まると、投稿の内容もぶれにくくなります。",
@@ -3139,7 +3151,7 @@
           "heading": "続ける仕組みを作る"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "求人発信を見直す5つの視点",
       "theme": "sns_recruiting",
       "title": "SNS求人で人が来ない\n原因は発信の順番"
