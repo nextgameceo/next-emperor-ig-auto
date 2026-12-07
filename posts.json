@@ -3195,6 +3195,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "転職は急がず情報収集から 決めなくていい まず気持ちを書き出す 詳細ページで中身を見る 読み比べてメモに残す 応募は決めてから",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9c9674d771b33c2ebfceecfdea72e822f07d20e4/images/2026-12-07/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9c9674d771b33c2ebfceecfdea72e822f07d20e4/images/2026-12-07/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9c9674d771b33c2ebfceecfdea72e822f07d20e4/images/2026-12-07/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9c9674d771b33c2ebfceecfdea72e822f07d20e4/images/2026-12-07/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9c9674d771b33c2ebfceecfdea72e822f07d20e4/images/2026-12-07/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9c9674d771b33c2ebfceecfdea72e822f07d20e4/images/2026-12-07/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9c9674d771b33c2ebfceecfdea72e822f07d20e4/images/2026-12-07/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-07/slide01.jpg",
         "images/2026-12-07/slide02.jpg",
@@ -3204,6 +3213,9 @@
         "images/2026-12-07/slide06.jpg",
         "images/2026-12-07/slide07.jpg"
       ],
+      "media_id": "18137963359827456",
+      "permalink": "https://www.instagram.com/p/DgpXbRBDnwc/",
+      "published_at": "2026-12-07T11:52:58+0000",
       "slides": [
         {
           "body": "情報を集めることと、転職を決めることは別のことです。気になるから見てみる、という軽い入口で十分。今の仕事を続けながら、のんびり進めて大丈夫です。",
@@ -3226,7 +3238,7 @@
           "heading": "応募は決めてから"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "夜職から昼職へ、焦らず進める4つの考え方",
       "theme": "first_step",
       "title": "転職は急がず\n情報収集から"
