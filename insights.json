@@ -2,59 +2,64 @@
   "data_sufficiency": "sufficient",
   "findings": [
     {
-      "claim": "全体として投稿のリーチが極めて小さく、保存・シェア・コメントの反応が出ていない",
+      "claim": "全体として保存・シェア・コメントが発生しておらず、反応はいいねのみに限られる",
       "confidence": "high",
-      "evidence": "seeker: 16投稿・リーチ合計41・中央値2.0・保存/シェア/コメント0。company: 10投稿・リーチ合計21・中央値2.0・保存/シェア/コメント0"
+      "evidence": "saved_total、shares_total、comments_totalは両オーディエンスとも0。likes_totalは求職者4、企業5"
     },
     {
-      "claim": "企業向けのfunnelとsns_recruitingはscore中央値が相対的に高いが、偶然の可能性が高く優位とは言えない",
-      "confidence": "low",
-      "evidence": "company:funnel 2投稿・リーチ合計3・いいね2・score中央値0.5、company:sns_recruiting 2投稿・リーチ合計4・いいね1・score中央値0.25。top1は reach2・score1.0 でいいね約2件相当"
+      "claim": "リーチが極めて小さく、scoreの差は偶然の影響が大きい",
+      "confidence": "high",
+      "evidence": "reach_medianは求職者2.0、企業2。top投稿のリーチは2〜3で、score 1.0はリーチ2に対するいいね1件程度の規模"
     },
     {
-      "claim": "求職者向けでは「夜の経験を言葉にする」系のstrengths投稿にいいねがつき、上位に入ったが、結論を出せる量ではない",
+      "claim": "企業向けfunnelとsns_recruitingは相対的にscoreが高めだが、有効なテーマとは言い切れない",
       "confidence": "low",
-      "evidence": "seeker:strengths 2投稿・リーチ合計4・いいね1・score中央値0.1667。top投稿は reach3・score0.3333"
+      "evidence": "company:funnelのscore_median 0.5(2投稿、リーチ計3、いいね2)、company:sns_recruitingは0.25(2投稿、リーチ計4、いいね1)。ただし同じsns_recruitingに、score 0・リーチ2の投稿もある"
     },
     {
-      "claim": "seeker:mindsetは相対的にリーチが大きいが、反応はほぼ伴っていない",
+      "claim": "求職者向けではstrengthsとinterview_prepにわずかな反応があるが、根拠は弱い",
       "confidence": "low",
-      "evidence": "seeker:mindset 2投稿・リーチ合計12(中央値6.0)・いいね1・score中央値0.1667。bottom投稿「昼職1年目の戸惑い 乗り越え方」は reach9・反応0。リーチが出た理由は集計値からは不明(仮説: テーマやタイトルが表示されやすかった可能性があるが未検証)"
+      "evidence": "seeker:strengthsはscore_median 0.1667(2投稿、いいね1)、interview_prepは0.1(2投稿、リーチ計9、いいね1)。top投稿『夜の経験を言葉にする3つの書き出し方』はscore 0.3333(リーチ3)"
     },
     {
-      "claim": "life_rhythm、job_types、job_check、potentialは反応0だが、リーチが1〜3と極小のため不人気とは断定できない",
+      "claim": "リーチが相対的に大きかった投稿でも反応は得られていない",
       "confidence": "low",
-      "evidence": "seeker:life_rhythm 3投稿・リーチ合計2・反応0、seeker:job_types 2投稿・リーチ合計6・反応0、seeker:job_check 2投稿・リーチ合計3・反応0、company:potential 2投稿・リーチ合計3・反応0"
+      "evidence": "bottom投稿『昼職1年目の戸惑い 乗り越え方』(mindset)はリーチ9でscore 0.0。seeker:mindsetはリーチ計14で最大だが、いいねは1件のみ"
+    },
+    {
+      "claim": "life_rhythmはリーチが特に小さい。ただしテーマ自体の弱さか配信側の要因かは判別できない",
+      "confidence": "low",
+      "evidence": "seeker:life_rhythmは3投稿でリーチ計2、中央値1、反応0"
     }
   ],
-  "generated_at": "2026-11-30T17:47:04.664565+09:00",
+  "generated_at": "2026-12-07T17:41:00.539309+09:00",
   "period_days": 56,
   "recommendations": {
     "company": {
       "avoid_themes": [],
       "prefer_themes": [
         "funnel",
-        "sns_recruiting"
+        "sns_recruiting",
+        "onboarding"
       ],
       "style_notes": [
-        "funnelの「応募される求人は道筋が見えている」のように、採用担当者の課題に直結する言い切り型タイトルを再検証する(仮説)",
-        "「準備チェック帳」のようなチェックリスト形式が上位に入ったが、2投稿程度なので追加投稿で再現性を確認する",
-        "同じsns_recruitingでも「届ける人から決める」はリーチ2・反応0だったため、テーマではなく表紙表現や構成の違いとして比較する",
-        "potentialは反応0だがリーチ合計3のため、判断を保留し切り口を変えて再投稿する"
+        "『応募される求人は道筋が見えている』のように、採用課題に対する答えを表紙で示す形式を再度試す(仮説)",
+        "チェックリスト形式(『準備チェック帳』)は保存されやすい可能性があるが、現状は保存0のため検証が必要",
+        "同テーマ内でも投稿ごとに反応が分かれており、テーマよりも表紙の訴求や切り口の違いを比較する"
       ]
     },
     "seeker": {
       "avoid_themes": [],
       "prefer_themes": [
         "strengths",
-        "mindset",
-        "interview_prep"
+        "interview_prep",
+        "mindset"
       ],
       "style_notes": [
-        "各テーマの投稿数が2〜3件でリーチも極小のため、避けるテーマは設定せず、同テーマで表紙や構成を変えて再検証する",
-        "strengthsの「夜の経験を言葉にする3つの書き出し方」のように、対象と具体的な行動数が表紙で分かる形を試す(仮説)",
-        "mindsetはリーチ9の投稿でも反応0だったため、保存したくなる要素(チェックリストや書き出しテンプレート)を加えて検証する(仮説)",
-        "保存・シェアが全体で0のため、最終ページに保存を促す一言や、見返せるまとめを入れて変化を見る"
+        "差は偶然の範囲のため、テーマを絞り込まず上記を小規模に再検証する(仮説)",
+        "表紙は『夜の経験を言葉にする』のように、対象者と得られる成果が一目で分かる具体的な書き方に寄せる(仮説)",
+        "保存・シェアを促すため、最終ページに『書き出しテンプレ』『チェックリスト』など保存したくなる要素を入れて試す(仮説)",
+        "リーチが低いため、ハッシュタグ・投稿時間・フォーマットなど配信面も並行して見直す"
       ]
     }
   },
@@ -63,9 +68,9 @@
       "company": {
         "comments_total": 0,
         "likes_total": 5,
-        "posts": 10,
-        "reach_median": 2.0,
-        "reach_total": 21,
+        "posts": 13,
+        "reach_median": 2,
+        "reach_total": 25,
         "saved_total": 0,
         "score_median": 0.0,
         "shares_total": 0,
@@ -74,9 +79,9 @@
       "seeker": {
         "comments_total": 0,
         "likes_total": 4,
-        "posts": 16,
+        "posts": 20,
         "reach_median": 2.0,
-        "reach_total": 41,
+        "reach_total": 51,
         "saved_total": 0,
         "score_median": 0.0,
         "shares_total": 0,
@@ -125,12 +130,45 @@
         "shares_total": 0,
         "total_interactions_total": 2
       },
+      "company:onboarding": {
+        "comments_total": 0,
+        "likes_total": 1,
+        "posts": 2,
+        "reach_median": 2.0,
+        "reach_total": 4,
+        "saved_total": 0,
+        "score_median": 0.1667,
+        "shares_total": 0,
+        "total_interactions_total": 1
+      },
+      "company:partnership": {
+        "comments_total": 0,
+        "likes_total": 1,
+        "posts": 2,
+        "reach_median": 2.0,
+        "reach_total": 4,
+        "saved_total": 0,
+        "score_median": 0.1667,
+        "shares_total": 0,
+        "total_interactions_total": 1
+      },
       "company:potential": {
         "comments_total": 0,
         "likes_total": 0,
         "posts": 2,
         "reach_median": 1.5,
         "reach_total": 3,
+        "saved_total": 0,
+        "score_median": 0.0,
+        "shares_total": 0,
+        "total_interactions_total": 0
+      },
+      "company:sales_support": {
+        "comments_total": 0,
+        "likes_total": 0,
+        "posts": 2,
+        "reach_median": 2.5,
+        "reach_total": 5,
         "saved_total": 0,
         "score_median": 0.0,
         "shares_total": 0,
@@ -151,8 +189,8 @@
         "comments_total": 0,
         "likes_total": 1,
         "posts": 2,
-        "reach_median": 4.0,
-        "reach_total": 8,
+        "reach_median": 4.5,
+        "reach_total": 9,
         "saved_total": 0,
         "score_median": 0.1,
         "shares_total": 0,
@@ -161,9 +199,9 @@
       "seeker:job_check": {
         "comments_total": 0,
         "likes_total": 0,
-        "posts": 2,
-        "reach_median": 1.5,
-        "reach_total": 3,
+        "posts": 3,
+        "reach_median": 2,
+        "reach_total": 5,
         "saved_total": 0,
         "score_median": 0.0,
         "shares_total": 0,
@@ -172,9 +210,9 @@
       "seeker:job_types": {
         "comments_total": 0,
         "likes_total": 0,
-        "posts": 2,
-        "reach_median": 3.0,
-        "reach_total": 6,
+        "posts": 3,
+        "reach_median": 3,
+        "reach_total": 8,
         "saved_total": 0,
         "score_median": 0.0,
         "shares_total": 0,
@@ -194,11 +232,11 @@
       "seeker:mindset": {
         "comments_total": 0,
         "likes_total": 1,
-        "posts": 2,
-        "reach_median": 6.0,
-        "reach_total": 12,
+        "posts": 3,
+        "reach_median": 3,
+        "reach_total": 14,
         "saved_total": 0,
-        "score_median": 0.1667,
+        "score_median": 0.0,
         "shares_total": 0,
         "total_interactions_total": 1
       },
@@ -243,7 +281,7 @@
         "title": "夜の経験を言葉にする\n3つの書き出し方"
       }
     ],
-    "total_posts": 26
+    "total_posts": 33
   },
-  "summary": "直近56日の26投稿はリーチが極めて小さく(求職者は合計41・中央値2、企業は合計21・中央値2)、保存・シェア・コメントはすべて0で、反応はいいねの合計9件のみでした。scoreの差はリーチ1〜3の投稿で1件のいいねが大きく響いた結果であり、テーマ間の優劣を示すだけの根拠はありません。現時点ではテーマ選定よりも、まずリーチ自体の確保と検証データの蓄積を優先すべき段階です(data_sufficiencyは'sufficient'ですが、数値の絶対量は小さい点に注意してください)。"
+  "summary": "直近56日の33投稿はリーチが極めて小さく(求職者向け合計51、企業向け合計25、中央値はどちらも2)、保存・シェア・コメントは全体で0件でした。反応はいいねのみ(求職者4件、企業5件)で、テーマ間の差は1件単位の偶然で動く水準です。そのため、どのテーマが有効かを示す強い結論は出せず、まずリーチ確保が課題だと考えられます。"
 }
