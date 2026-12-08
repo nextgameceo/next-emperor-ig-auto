@@ -3275,6 +3275,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "求人票の最後の一行見直してみませんか 仕事内容は動詞で書く 条件は探さず分かる形に 経験の幅を書いておく 応募後の流れも見せる まず1項目だけ直す",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/0a7247ce084312a757c5d790fd6c818f4e88197b/images/2026-12-08/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/0a7247ce084312a757c5d790fd6c818f4e88197b/images/2026-12-08/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/0a7247ce084312a757c5d790fd6c818f4e88197b/images/2026-12-08/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/0a7247ce084312a757c5d790fd6c818f4e88197b/images/2026-12-08/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/0a7247ce084312a757c5d790fd6c818f4e88197b/images/2026-12-08/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/0a7247ce084312a757c5d790fd6c818f4e88197b/images/2026-12-08/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/0a7247ce084312a757c5d790fd6c818f4e88197b/images/2026-12-08/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-08/slide01.jpg",
         "images/2026-12-08/slide02.jpg",
@@ -3284,6 +3293,9 @@
         "images/2026-12-08/slide06.jpg",
         "images/2026-12-08/slide07.jpg"
       ],
+      "media_id": "18124020967763118",
+      "permalink": "https://www.instagram.com/p/Dgr8MxiIa2J/",
+      "published_at": "2026-12-08T11:52:50+0000",
       "slides": [
         {
           "body": "「営業業務全般」だけでは、仕事の姿が浮かびません。「お客様の相談を聞き、提案をまとめる」のように、動きが見える言葉に直してみましょう。",
@@ -3306,7 +3318,7 @@
           "heading": "まず1項目だけ直す"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "応募の背中を押す4つの見直し点",
       "theme": "job_posting",
       "title": "求人票の最後の一行\n見直してみませんか"
