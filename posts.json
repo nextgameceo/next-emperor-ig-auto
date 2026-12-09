@@ -3372,6 +3372,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "転職前に見直すお金の備え4つ まず収入の変化を知る 毎月の出ていくお金 備えの目安を決める 求人の条件でも確かめる まず何をすればいい？",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/548f8ed479da3f34682c5818e8aef32dca50fb44/images/2026-12-09/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/548f8ed479da3f34682c5818e8aef32dca50fb44/images/2026-12-09/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/548f8ed479da3f34682c5818e8aef32dca50fb44/images/2026-12-09/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/548f8ed479da3f34682c5818e8aef32dca50fb44/images/2026-12-09/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/548f8ed479da3f34682c5818e8aef32dca50fb44/images/2026-12-09/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/548f8ed479da3f34682c5818e8aef32dca50fb44/images/2026-12-09/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/548f8ed479da3f34682c5818e8aef32dca50fb44/images/2026-12-09/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-09/slide01.jpg",
         "images/2026-12-09/slide02.jpg",
@@ -3381,6 +3390,9 @@
         "images/2026-12-09/slide06.jpg",
         "images/2026-12-09/slide07.jpg"
       ],
+      "media_id": "17959722063295405",
+      "permalink": "https://www.instagram.com/p/DguhA01F26J/",
+      "published_at": "2026-12-09T11:52:53+0000",
       "slides": [
         {
           "body": "働き方が変わると、お金の入り方も変わることがあります。今の収入が毎月どう入っているか、書き出してみましょう。固定か、変わるかも分けて書きます。",
@@ -3403,7 +3415,7 @@
           "heading": "まず何をすればいい？"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "書き出して整える4つの考え方",
       "theme": "money_plan",
       "title": "転職前に見直す\nお金の備え4つ"
