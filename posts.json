@@ -3452,6 +3452,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "応募ボタンまでの距離を測ってみる 求職者の動きをたどる 最初の入口を一つに 詳細ページに答えを置く 応募窓口は迷わず まず一人になって試す",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/22348bc6e69287f4ecca2e677d6330afec0c730b/images/2026-12-10/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/22348bc6e69287f4ecca2e677d6330afec0c730b/images/2026-12-10/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/22348bc6e69287f4ecca2e677d6330afec0c730b/images/2026-12-10/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/22348bc6e69287f4ecca2e677d6330afec0c730b/images/2026-12-10/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/22348bc6e69287f4ecca2e677d6330afec0c730b/images/2026-12-10/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/22348bc6e69287f4ecca2e677d6330afec0c730b/images/2026-12-10/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/22348bc6e69287f4ecca2e677d6330afec0c730b/images/2026-12-10/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-10/slide01.jpg",
         "images/2026-12-10/slide02.jpg",
@@ -3461,6 +3470,9 @@
         "images/2026-12-10/slide06.jpg",
         "images/2026-12-10/slide07.jpg"
       ],
+      "media_id": "18256999870310603",
+      "permalink": "https://www.instagram.com/p/DgxFybrjNYW/",
+      "published_at": "2026-12-10T11:52:49+0000",
       "slides": [
         {
           "body": "求人を見つけてから応募するまでの動きを、求職者の目線で順に書き出します。気づいた入口から応募窓口までに、迷う場所がないかを探してみましょう。",
@@ -3483,7 +3495,7 @@
           "heading": "まず一人になって試す"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "応募前に離れる人を減らす4つの点検",
       "theme": "funnel",
       "title": "応募ボタンまでの\n距離を測ってみる"
