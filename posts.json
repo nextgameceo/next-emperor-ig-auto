@@ -3523,6 +3523,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "昼職の前に整える睡眠と1日の流れ まず今の1日を書く 就寝時間を少しずつ前へ 朝の光で体を起こす 食事の時間をそろえる 通勤の予行をしてみる",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ad91ad662497ff05a9b607c8f06acfdfcfabbce6/images/2026-12-11/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ad91ad662497ff05a9b607c8f06acfdfcfabbce6/images/2026-12-11/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ad91ad662497ff05a9b607c8f06acfdfcfabbce6/images/2026-12-11/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ad91ad662497ff05a9b607c8f06acfdfcfabbce6/images/2026-12-11/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ad91ad662497ff05a9b607c8f06acfdfcfabbce6/images/2026-12-11/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ad91ad662497ff05a9b607c8f06acfdfcfabbce6/images/2026-12-11/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/ad91ad662497ff05a9b607c8f06acfdfcfabbce6/images/2026-12-11/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-11/slide01.jpg",
         "images/2026-12-11/slide02.jpg",
@@ -3532,6 +3541,9 @@
         "images/2026-12-11/slide06.jpg",
         "images/2026-12-11/slide07.jpg"
       ],
+      "media_id": "18122208698086298",
+      "permalink": "https://www.instagram.com/p/DgzrfADjBqZ/",
+      "published_at": "2026-12-11T12:00:41+0000",
       "slides": [
         {
           "body": "起きる時間、食事、眠る時間を紙に書き出します。変えたいところより、今の流れを知ることが先です。責めずに事実だけを並べてみましょう。",
@@ -3554,7 +3566,7 @@
           "heading": "通勤の予行をしてみる"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "無理なく切り替える5つのステップ",
       "theme": "life_rhythm",
       "title": "昼職の前に整える\n睡眠と1日の流れ"
