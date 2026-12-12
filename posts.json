@@ -3594,6 +3594,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "夜の強みを言葉にする5つの型 接客は「気配り」と言える 傾聴は「聞き出す力」 状況判断は「見極め」 続けた工夫は「継続力」 まず一つだけ書いてみる",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/2ed9afecb1f8f9007b419658ab456c582fda14f3/images/2026-12-12/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/2ed9afecb1f8f9007b419658ab456c582fda14f3/images/2026-12-12/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/2ed9afecb1f8f9007b419658ab456c582fda14f3/images/2026-12-12/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/2ed9afecb1f8f9007b419658ab456c582fda14f3/images/2026-12-12/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/2ed9afecb1f8f9007b419658ab456c582fda14f3/images/2026-12-12/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/2ed9afecb1f8f9007b419658ab456c582fda14f3/images/2026-12-12/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/2ed9afecb1f8f9007b419658ab456c582fda14f3/images/2026-12-12/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-12/slide01.jpg",
         "images/2026-12-12/slide02.jpg",
@@ -3603,6 +3612,9 @@
         "images/2026-12-12/slide06.jpg",
         "images/2026-12-12/slide07.jpg"
       ],
+      "media_id": "18588728533077912",
+      "permalink": "https://www.instagram.com/p/Dg2QaLJjDKB/",
+      "published_at": "2026-12-12T12:01:45+0000",
       "slides": [
         {
           "body": "お客様の様子を見て、先回りして動いた経験はありませんか。それは相手の状況を読んで行動する力です。仕事の場面を一つ思い浮かべてみましょう。",
@@ -3625,7 +3637,7 @@
           "heading": "まず一つだけ書いてみる"
         }
       ],
-      "status": "publishing",
+      "status": "published",
       "subtitle": "接客・傾聴・判断を伝わる言葉に",
       "theme": "strengths",
       "title": "夜の強みを\n言葉にする5つの型"
