@@ -3694,6 +3694,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "肩書きより人柄を見る採用 肩書きだけで測らない 見たい対人スキルを決める 質問は場面で聞く 自社の仕事に置き換える まず見たい力を3つ書く",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/b3428d0d100eff518c5797d0f64326b8ca0a1947/images/2026-12-13/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/b3428d0d100eff518c5797d0f64326b8ca0a1947/images/2026-12-13/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/b3428d0d100eff518c5797d0f64326b8ca0a1947/images/2026-12-13/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/b3428d0d100eff518c5797d0f64326b8ca0a1947/images/2026-12-13/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/b3428d0d100eff518c5797d0f64326b8ca0a1947/images/2026-12-13/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/b3428d0d100eff518c5797d0f64326b8ca0a1947/images/2026-12-13/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/b3428d0d100eff518c5797d0f64326b8ca0a1947/images/2026-12-13/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-13/slide01.jpg",
         "images/2026-12-13/slide02.jpg",
@@ -3703,6 +3712,9 @@
         "images/2026-12-13/slide06.jpg",
         "images/2026-12-13/slide07.jpg"
       ],
+      "media_id": "18118470226875484",
+      "permalink": "https://www.instagram.com/p/Dg40JyfjCfs/",
+      "published_at": "2026-12-13T11:52:37+0000",
       "slides": [
         {
           "body": "職歴の欄に並ぶのは、業界名や役職名です。でも、その人が日々どう人と向き合ってきたかは、肩書きだけでは見えません。まず『どんな場面で何をしてきたか』に目を向けます。",
@@ -3725,7 +3737,7 @@
           "heading": "まず見たい力を3つ書く"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "対人スキルで人を見る4つの視点",
       "theme": "potential",
       "title": "肩書きより\n人柄を見る採用"
