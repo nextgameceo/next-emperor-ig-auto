@@ -3774,6 +3774,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "昼職1年目の戸惑いをほどく 最初は戸惑って当然 分からないを溜めない 報連相は短く先に 疲れの出方も変わる 週1回の振り返りを",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/33ddf7169c894be1cf41ea808bb3eccca7581a48/images/2026-12-14/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/33ddf7169c894be1cf41ea808bb3eccca7581a48/images/2026-12-14/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/33ddf7169c894be1cf41ea808bb3eccca7581a48/images/2026-12-14/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/33ddf7169c894be1cf41ea808bb3eccca7581a48/images/2026-12-14/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/33ddf7169c894be1cf41ea808bb3eccca7581a48/images/2026-12-14/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/33ddf7169c894be1cf41ea808bb3eccca7581a48/images/2026-12-14/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/33ddf7169c894be1cf41ea808bb3eccca7581a48/images/2026-12-14/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-14/slide01.jpg",
         "images/2026-12-14/slide02.jpg",
@@ -3783,6 +3792,9 @@
         "images/2026-12-14/slide06.jpg",
         "images/2026-12-14/slide07.jpg"
       ],
+      "media_id": "17870468805675732",
+      "permalink": "https://www.instagram.com/p/Dg7Y_JcDwUc/",
+      "published_at": "2026-12-14T11:52:59+0000",
       "slides": [
         {
           "body": "働く時間も人との関わり方も変わります。慣れない感覚があるのは自然なことです。うまくいかない日があっても、これまでの経験が消えるわけではありません。",
@@ -3805,7 +3817,7 @@
           "heading": "週1回の振り返りを"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "つまずきやすい場面と進め方5つ",
       "theme": "mindset",
       "title": "昼職1年目の\n戸惑いをほどく"
