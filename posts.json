@@ -3845,6 +3845,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "棚卸しは一人で書かず会話から まず1日を書き出す 身近な人に聞いてみる 声に出して話してみる 出てきた言葉を分ける まず今日は1つだけ",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9e475611ce768f69c374eedd13bca80027e56f98/images/2026-12-15/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9e475611ce768f69c374eedd13bca80027e56f98/images/2026-12-15/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9e475611ce768f69c374eedd13bca80027e56f98/images/2026-12-15/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9e475611ce768f69c374eedd13bca80027e56f98/images/2026-12-15/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9e475611ce768f69c374eedd13bca80027e56f98/images/2026-12-15/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9e475611ce768f69c374eedd13bca80027e56f98/images/2026-12-15/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/9e475611ce768f69c374eedd13bca80027e56f98/images/2026-12-15/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-15/slide01.jpg",
         "images/2026-12-15/slide02.jpg",
@@ -3854,6 +3863,9 @@
         "images/2026-12-15/slide06.jpg",
         "images/2026-12-15/slide07.jpg"
       ],
+      "media_id": "17972014134215157",
+      "permalink": "https://www.instagram.com/p/Dg9-rHSD_TW/",
+      "published_at": "2026-12-15T12:00:48+0000",
       "slides": [
         {
           "body": "出勤前から帰宅までの流れを、ざっくりメモにします。やっていたことを小さな動作まで書くのがコツです。気づかなかった得意が、行動の中に見えてきます。",
@@ -3876,7 +3888,7 @@
           "heading": "まず今日は1つだけ"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "自分の得意が見える4つの方法",
       "theme": "self_analysis",
       "title": "棚卸しは一人で\n書かず会話から"
