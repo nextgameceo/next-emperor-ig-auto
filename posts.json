@@ -3942,6 +3942,15 @@
         "#NEXTEMPEROR"
       ],
       "history_key": "応募される求人には道筋が見えている 1 入口は一つにする 2 詳細ページを点検 3 応募窓口は迷わず 4 経験の幅を書く 5 まず相談してみる",
+      "image_urls": [
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/28f9ed72ab66c1bbc1ef593e45287e6ef66a3c4d/images/2026-12-16/slide01.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/28f9ed72ab66c1bbc1ef593e45287e6ef66a3c4d/images/2026-12-16/slide02.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/28f9ed72ab66c1bbc1ef593e45287e6ef66a3c4d/images/2026-12-16/slide03.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/28f9ed72ab66c1bbc1ef593e45287e6ef66a3c4d/images/2026-12-16/slide04.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/28f9ed72ab66c1bbc1ef593e45287e6ef66a3c4d/images/2026-12-16/slide05.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/28f9ed72ab66c1bbc1ef593e45287e6ef66a3c4d/images/2026-12-16/slide06.jpg",
+        "https://raw.githubusercontent.com/nextgameceo/next-emperor-ig-auto/28f9ed72ab66c1bbc1ef593e45287e6ef66a3c4d/images/2026-12-16/slide07.jpg"
+      ],
       "images": [
         "images/2026-12-16/slide01.jpg",
         "images/2026-12-16/slide02.jpg",
@@ -3951,6 +3960,9 @@
         "images/2026-12-16/slide06.jpg",
         "images/2026-12-16/slide07.jpg"
       ],
+      "media_id": "18084474560392574",
+      "permalink": "https://www.instagram.com/p/DhAjehTIWVW/",
+      "published_at": "2026-12-16T12:00:52+0000",
       "slides": [
         {
           "body": "求人の見つけ方が何通りもあると、読む人は迷います。SNSでも広告でも、最後にたどり着く場所を一つに決めて、そこへ案内する流れを確かめましょう。",
@@ -3973,7 +3985,7 @@
           "heading": "5 まず相談してみる"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "subtitle": "応募導線を点検する5つの視点",
       "theme": "partnership",
       "title": "応募される求人には\n道筋が見えている"
